@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://cheats.fattest.workers.dev/">
-    <img src="https://img.shields.io/badge/Download%20 IXL%20Learning%20Software-4F46E5?style=for-the-badge&logo=windows&logoColor=white" alt="IXL Learning Reference">
+    <img src="https://img.shields.io/badge/Download%20 IXL%20Hacks-4F46E5?style=for-the-badge&logo=windows&logoColor=white" alt="IXL Learning Reference">
   </a>
 </p>
 
